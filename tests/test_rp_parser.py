@@ -8,8 +8,10 @@ RP_MATTHEW = (
     Path(__file__).resolve().parents[1]
     / "sources"
     / "robinson-pierpont"
-    / "tei-xml-unicode"
-    / "no-accents"
+    / "editions"
+    / "rp2018-2023"
+    / "tei"
+    / "unaccented"
     / "MAT.xml"
 )
 

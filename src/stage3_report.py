@@ -52,8 +52,8 @@ def load_sources():
                 ROOT / "ght" / "ghtg_usfm" / ght_file
             ),
             "RP": parse_rp(
-                ROOT / "robinson-pierpont" / "tei-xml-unicode"
-                / "no-accents" / rp_file
+                ROOT / "robinson-pierpont" / "editions" / "rp2018-2023" / "tei" / "unaccented"
+                / rp_file
             ),
             "TR": parse_scrivener(
                 ROOT / "Scrivener" / "gntscr.xml",
@@ -217,12 +217,12 @@ def main():
         else:
             row["unclassified_units"] += 1
 #"""
-    print("\nUnclassified MRK GHT -> SR candidates:")
+    print("\nUnclassified ACT TR -> SR candidates:")
 
     for candidate_id, candidate in candidate_items.items():
         if (
-            candidate["book"] != "MRK"
-            or candidate["source_a"] != "GHT"
+            candidate["book"] != "ACT"
+            or candidate["source_a"] != "TR"
             or candidate["source_b"] != "SR"
         ):
             continue

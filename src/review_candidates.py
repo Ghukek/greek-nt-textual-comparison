@@ -50,8 +50,8 @@ for book, (ght_file, rp_file, sr_file, sbl_file) in books.items():
     sources[book] = {
         "GHT": parse_ght(root / "ght" / "ghtg_usfm" / ght_file),
         "RP": parse_rp(
-            root / "robinson-pierpont" / "tei-xml-unicode"
-            / "no-accents" / rp_file
+            root / "robinson-pierpont" / "editions" / "rp2018-2023" / "tei" / "unaccented"
+            / rp_file
         ),
         "TR": parse_scrivener(
             root / "Scrivener" / "gntscr.xml",
