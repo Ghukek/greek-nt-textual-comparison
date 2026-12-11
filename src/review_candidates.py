@@ -137,8 +137,6 @@ def candidate_records(book, name_a, words_a, name_b, words_b, context=5, merge_g
             "book": book,
             "source_a": name_a,
             "source_b": name_b,
-            "source_a_start_index": a_start,
-            "source_b_start_index": b_start,
             "source_a_start_reference": (
                 [words_a[a_start]["chapter"], words_a[a_start]["verse"]]
                 if a_start < a_end else None
@@ -154,6 +152,14 @@ def candidate_records(book, name_a, words_a, name_b, words_b, context=5, merge_g
             "source_b_region": [
                 normalize_word(item["word"])
                 for item in words_b[b_start:b_end]
+            ],
+            "source_b_context_before": [
+                normalize_word(item["word"])
+                for item in words_b[max(0, b_start - 5):b_start]
+            ],
+            "source_b_context_after": [
+                normalize_word(item["word"])
+                for item in words_b[b_end:b_end + 5]
             ],
         }
         encoded = json.dumps(
