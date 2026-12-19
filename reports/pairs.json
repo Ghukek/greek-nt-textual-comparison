@@ -118,22 +118,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.729627398674813
+        "value": 1.7903253572043383
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.764047844419585
+        "value": 1.8419693578929248
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 9.43980724550383
+        "value": 9.33895679118609
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 8.484639876086396
+        "value": 8.40936477879153
       },
       {
         "source_a": "RP",
@@ -174,22 +174,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 2.202908527665433
+        "value": 2.2723360302978137
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.254539196282592
+        "value": 2.341194697882596
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 10.911281301092849
+        "value": 10.81941814425891
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 9.964719043111609
+        "value": 9.889826131864348
       },
       {
         "source_a": "RP",
@@ -357,7 +357,7 @@
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 4.137063816409934
+        "value": 5.262496070418107
       },
       {
         "source_a": "RP",
@@ -372,7 +372,7 @@
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 4.587213692423861
+        "value": 5.763906367983891
       },
       {
         "source_a": "TR",
@@ -382,12 +382,12 @@
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 4.886769964243146
+        "value": 6.009660623549338
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 2.067267189423887
+        "value": 0.8554209059685051
       }
     ]
   },
@@ -413,7 +413,7 @@
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 4.847532222571519
+        "value": 5.960389814523735
       },
       {
         "source_a": "RP",
@@ -428,7 +428,7 @@
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 5.726151522778757
+        "value": 6.902844198338787
       },
       {
         "source_a": "TR",
@@ -438,12 +438,12 @@
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 6.066118813123392
+        "value": 7.170190075904899
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 2.2227982632363426
+        "value": 1.0109519797809603
       }
     ]
   },
@@ -790,52 +790,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7336594041796354
+        "value": 1.4454080498109851
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.7781236104935527
+        "value": 1.33422281521014
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.2227656736327257
+        "value": 2.468312208138759
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2672298799466428
+        "value": 2.44607516121859
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.2884402041269137
+        "value": 0.42156645218548927
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.4422010206345683
+        "value": 3.2394053694253384
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.4422010206345683
+        "value": 3.372531617483914
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.7283403500997119
+        "value": 3.744737425216042
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.706182140483049
+        "value": 3.6561045867493904
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.2683963319167971
+        "value": 0.29076269290986356
       }
     ]
   },
@@ -846,52 +846,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.755891507336594
+        "value": 1.6900155659328442
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.8225878168074701
+        "value": 1.979097175895041
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.2449977767896843
+        "value": 2.779630865021125
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2672298799466428
+        "value": 2.7129197242606184
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.48812957621477704
+        "value": 0.710006656312403
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.4865764366540937
+        "value": 3.927224317727979
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.464388728644331
+        "value": 4.015975149767029
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.794814978949701
+        "value": 4.387325504099269
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.750498559716375
+        "value": 4.254376246399291
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.29076269290986356
+        "value": 0.33549541489599644
       }
     ]
   },
@@ -902,52 +902,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7114273010226767
+        "value": 1.2894619831036016
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.5780346820809248
+        "value": 1.200533570475767
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.1116051578479325
+        "value": 2.0453534904401955
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.9782125389061804
+        "value": 2.000889284126278
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.13321492007104796
+        "value": 0.2664298401420959
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.5541740674955595
+        "value": 3.0639431616341026
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.3321492007104796
+        "value": 3.019538188277087
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.5541740674955595
+        "value": 3.2415630550621666
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.2877442273534636
+        "value": 3.019538188277087
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.26929982046678635
+        "value": 0.4039497307001795
       }
     ]
   },
@@ -958,52 +958,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.755891507336594
+        "value": 1.6451756336149401
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.6224988883948421
+        "value": 1.5562472209871054
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.1560693641618496
+        "value": 2.4455313472654514
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.0226767452200978
+        "value": 2.3566029346376167
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.13321492007104796
+        "value": 0.2664298401420959
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.5985790408525755
+        "value": 3.774422735346359
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.4209591474245116
+        "value": 3.7300177619893424
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.5985790408525755
+        "value": 3.952042628774423
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.3765541740674956
+        "value": 3.7300177619893424
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.26929982046678635
+        "value": 0.4488330341113106
       }
     ]
   },
@@ -1014,108 +1014,108 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7739307535641547
+        "value": 1.6293279022403258
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.9775967413441956
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SR",
-        "value": 2.0366598778004072
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SBL",
-        "value": 1.8737270875763747
-      },
-      {
-        "source_a": "RP",
-        "source_b": "TR",
-        "value": 0.5286701911346076
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SR",
-        "value": 2.277348515656771
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SBL",
-        "value": 2.155347702318015
-      },
-      {
-        "source_a": "TR",
-        "source_b": "SR",
-        "value": 2.4360535931790497
-      },
-      {
-        "source_a": "TR",
-        "source_b": "SBL",
-        "value": 2.3142509135200973
-      },
-      {
-        "source_a": "SR",
-        "source_b": "SBL",
-        "value": 0.24855012427506215
-      }
-    ]
-  },
-  {
-    "book": "EPH",
-    "metric": "total",
-    "pairs": [
-      {
-        "source_a": "GHT",
-        "source_b": "RP",
-        "value": 0.8146639511201629
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "TR",
-        "value": 0.9775967413441956
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SR",
-        "value": 2.1181262729124235
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SBL",
         "value": 1.9144602851323826
       },
       {
+        "source_a": "GHT",
+        "source_b": "SR",
+        "value": 3.136456211812627
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SBL",
+        "value": 2.9327902240325865
+      },
+      {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.5286701911346076
+        "value": 0.7726718178121188
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.3586823912159414
+        "value": 4.188694591297275
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.2366815778771856
+        "value": 4.06669377795852
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.5578562728380025
+        "value": 4.506699147381242
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.3548518067397484
+        "value": 4.466098254161591
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.24855012427506215
+        "value": 0.3728251864125932
+      }
+    ]
+  },
+  {
+    "book": "EPH",
+    "metric": "total",
+    "pairs": [
+      {
+        "source_a": "GHT",
+        "source_b": "RP",
+        "value": 1.7922606924643585
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "TR",
+        "value": 2.0773930753564156
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SR",
+        "value": 3.584521384928717
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SBL",
+        "value": 3.340122199592668
+      },
+      {
+        "source_a": "RP",
+        "source_b": "TR",
+        "value": 0.7726718178121188
+      },
+      {
+        "source_a": "RP",
+        "source_b": "SR",
+        "value": 4.839365595770639
+      },
+      {
+        "source_a": "RP",
+        "source_b": "SBL",
+        "value": 4.717364782431883
+      },
+      {
+        "source_a": "TR",
+        "source_b": "SR",
+        "value": 5.156313438895656
+      },
+      {
+        "source_a": "TR",
+        "source_b": "SBL",
+        "value": 5.115712545676005
+      },
+      {
+        "source_a": "SR",
+        "source_b": "SBL",
+        "value": 0.4556752278376139
       }
     ]
   },
@@ -1126,52 +1126,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.4007308160779537
+        "value": 1.6433353621424223
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.4007308160779537
+        "value": 1.704199634814364
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.3751522533495737
+        "value": 3.2866707242848445
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2180267965895248
+        "value": 2.251978088861838
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.2437538086532602
+        "value": 0.5484460694698354
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.401584399756246
+        "value": 3.2297379646556976
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.8890920170627667
+        "value": 3.1687995124923827
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.5234613040828764
+        "value": 3.656307129798903
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.010968921389397
+        "value": 4.2656916514320535
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 1.5950920245398774
+        "value": 1.6564417177914113
       }
     ]
   },
@@ -1182,52 +1182,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.6443361753958587
+        "value": 2.9214850882531955
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.5225334957369063
+        "value": 2.9214850882531955
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.4360535931790497
+        "value": 3.408399269628728
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2789281364190013
+        "value": 2.373706634205721
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.2437538086532602
+        "value": 0.6093845216331505
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.5843997562461913
+        "value": 3.595368677635588
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.071907373552712
+        "value": 4.387568555758683
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.6453382084095063
+        "value": 4.082876294942109
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.1328458257160268
+        "value": 5.545399146861669
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 1.5950920245398774
+        "value": 1.6564417177914113
       }
     ]
   },
@@ -1238,52 +1238,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.1808576755748912
+        "value": 2.113113735239279
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.1187072715972655
+        "value": 2.050963331261653
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.3617153511497824
+        "value": 3.791174642635177
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.6780609073958979
+        "value": 3.480422622747048
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.6195786864931847
+        "value": 1.1771995043370507
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.8500619578686495
+        "value": 4.956629491945478
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.0446096654275094
+        "value": 4.584882280049566
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.9629629629629632
+        "value": 5.555555555555555
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.2222222222222223
+        "value": 5.246913580246913
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 1.0752688172043012
+        "value": 1.1385199240986716
       }
     ]
   },
@@ -1294,52 +1294,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.2430080795525171
+        "value": 2.175264139216905
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.1808576755748912
+        "value": 2.113113735239279
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.4238657551274083
+        "value": 3.9776258545680543
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.740211311373524
+        "value": 3.6668738346799254
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.6195786864931847
+        "value": 1.1771995043370507
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.9120198265179678
+        "value": 5.1425030978934325
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.1065675340768277
+        "value": 4.770755885997522
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 3.0246913580246915
+        "value": 5.802469135802469
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.2839506172839505
+        "value": 5.493827160493827
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 1.0752688172043012
+        "value": 1.1385199240986716
       }
     ]
   },
@@ -1350,52 +1350,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.9352037408149633
+        "value": 1.3360053440213762
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.1356045424181698
+        "value": 1.6700066800267204
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.137608550434202
+        "value": 2.80561122244489
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.8036072144288577
+        "value": 2.6052104208416833
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.6012024048096193
+        "value": 0.7348029392117569
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.5384101536406143
+        "value": 3.473613894455578
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.338009352037408
+        "value": 3.2732130928523713
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.74247491638796
+        "value": 4.013377926421405
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.8093645484949836
+        "value": 3.7458193979933108
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.8124576844955992
+        "value": 1.2186865267433988
       }
     ]
   },
@@ -1406,52 +1406,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.9352037408149633
+        "value": 1.3360053440213762
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.1356045424181698
+        "value": 1.6700066800267204
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.137608550434202
+        "value": 3.139612558450234
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.8036072144288577
+        "value": 2.9392117568470275
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.6012024048096193
+        "value": 0.7348029392117569
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.5384101536406143
+        "value": 3.807615230460922
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.338009352037408
+        "value": 3.6072144288577155
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.74247491638796
+        "value": 4.3478260869565215
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.8093645484949836
+        "value": 4.080267558528428
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.8124576844955992
+        "value": 1.2863913337846988
       }
     ]
   },
@@ -1462,52 +1462,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7228915662650602
+        "value": 1.566265060240964
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.7228915662650602
+        "value": 1.8072289156626504
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.8433734939759037
+        "value": 2.4096385542168677
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.48192771084337355
+        "value": 2.6506024096385543
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.24009603841536614
+        "value": 0.7202881152460985
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.2004801920768309
+        "value": 3.481392557022809
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 0.8403361344537815
+        "value": 3.721488595438175
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.1961722488038278
+        "value": 3.9473684210526314
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.076555023923445
+        "value": 4.425837320574163
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.6067961165048543
+        "value": 1.0922330097087378
       }
     ]
   },
@@ -1518,52 +1518,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7228915662650602
+        "value": 1.8072289156626504
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.7228915662650602
+        "value": 2.0481927710843375
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.8433734939759037
+        "value": 2.5301204819277108
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.48192771084337355
+        "value": 3.0120481927710845
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.24009603841536614
+        "value": 0.7202881152460985
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.2004801920768309
+        "value": 3.8415366146458583
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 0.8403361344537815
+        "value": 4.321728691476591
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.1961722488038278
+        "value": 4.30622009569378
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.076555023923445
+        "value": 5.023923444976076
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.6067961165048543
+        "value": 1.2135922330097086
       }
     ]
   },
@@ -1574,52 +1574,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.31036623215394166
+        "value": 0.8690254500310366
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.5586592178770949
+        "value": 1.303538175046555
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.1173184357541899
+        "value": 2.2967101179391682
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.3656114214773432
+        "value": 2.0484171322160147
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.24676125848241826
+        "value": 0.431832202344232
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.2954966070326959
+        "value": 2.8994447871684144
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.4805675508945095
+        "value": 2.8994447871684144
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.477832512315271
+        "value": 3.32512315270936
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.66256157635468
+        "value": 3.32512315270936
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.18832391713747645
+        "value": 0.6277463904582549
       }
     ]
   },
@@ -1630,52 +1630,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.37243947858473
+        "value": 1.0552451893234016
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.6828057107386716
+        "value": 1.48975791433892
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.1793916821849781
+        "value": 2.7312228429546863
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.4276846679081316
+        "value": 2.4829298572315333
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.30845157310302285
+        "value": 0.5552128315854411
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.418877236273905
+        "value": 3.269586674892042
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.6039481801357187
+        "value": 3.3929673041332507
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.600985221674877
+        "value": 3.8177339901477834
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.7857142857142856
+        "value": 3.9408866995073892
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.18832391713747645
+        "value": 0.7532956685499058
       }
     ]
   },
@@ -1686,103 +1686,47 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.24096385542168677
+        "value": 1.0441767068273093
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.321285140562249
+        "value": 1.285140562248996
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.4016064257028112
+        "value": 1.5261044176706828
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.8032128514056224
+        "value": 1.6867469879518073
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.15987210231814547
+        "value": 0.2398081534772182
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 0.6394884092725819
+        "value": 2.5579536370903275
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 0.8792965627498002
+        "value": 2.5579536370903275
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 0.7188498402555911
+        "value": 2.7955271565495208
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 0.9584664536741214
-      },
-      {
-        "source_a": "SR",
-        "source_b": "SBL",
-        "value": 0.40355125100887806
-      }
-    ]
-  },
-  {
-    "book": "2TI",
-    "metric": "total",
-    "pairs": [
-      {
-        "source_a": "GHT",
-        "source_b": "RP",
-        "value": 0.24096385542168677
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "TR",
-        "value": 0.321285140562249
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SR",
-        "value": 0.5622489959839357
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SBL",
-        "value": 0.8835341365461846
-      },
-      {
-        "source_a": "RP",
-        "source_b": "TR",
-        "value": 0.15987210231814547
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SR",
-        "value": 0.7993605115907274
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SBL",
-        "value": 0.9592326139088728
-      },
-      {
-        "source_a": "TR",
-        "source_b": "SR",
-        "value": 0.8785942492012779
-      },
-      {
-        "source_a": "TR",
-        "source_b": "SBL",
-        "value": 1.038338658146965
+        "value": 2.7955271565495208
       },
       {
         "source_a": "SR",
@@ -1792,28 +1736,84 @@
     ]
   },
   {
+    "book": "2TI",
+    "metric": "total",
+    "pairs": [
+      {
+        "source_a": "GHT",
+        "source_b": "RP",
+        "value": 1.3654618473895583
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "TR",
+        "value": 1.6064257028112447
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SR",
+        "value": 1.8473895582329318
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SBL",
+        "value": 1.9277108433734942
+      },
+      {
+        "source_a": "RP",
+        "source_b": "TR",
+        "value": 0.2398081534772182
+      },
+      {
+        "source_a": "RP",
+        "source_b": "SR",
+        "value": 3.1974420463629096
+      },
+      {
+        "source_a": "RP",
+        "source_b": "SBL",
+        "value": 3.117505995203837
+      },
+      {
+        "source_a": "TR",
+        "source_b": "SR",
+        "value": 3.4345047923322687
+      },
+      {
+        "source_a": "TR",
+        "source_b": "SBL",
+        "value": 3.3546325878594248
+      },
+      {
+        "source_a": "SR",
+        "source_b": "SBL",
+        "value": 0.5649717514124294
+      }
+    ]
+  },
+  {
     "book": "TIT",
     "metric": "textual",
     "pairs": [
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.3021148036253776
+        "value": 0.6042296072507553
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.1510574018126888
+        "value": 0.7552870090634441
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.3595166163141994
+        "value": 2.416918429003021
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2084592145015105
+        "value": 2.1148036253776437
       },
       {
         "source_a": "RP",
@@ -1823,27 +1823,27 @@
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.5060240963855422
+        "value": 3.0120481927710845
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.355421686746988
+        "value": 2.710843373493976
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.3533834586466165
+        "value": 3.1578947368421053
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.2030075187969926
+        "value": 2.857142857142857
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.1519756838905775
+        "value": 0.303951367781155
       }
     ]
   },
@@ -1854,22 +1854,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.3021148036253776
+        "value": 0.906344410876133
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.1510574018126888
+        "value": 1.0574018126888218
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.3595166163141994
+        "value": 2.56797583081571
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2084592145015105
+        "value": 2.2658610271903323
       },
       {
         "source_a": "RP",
@@ -1879,27 +1879,27 @@
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.5060240963855422
+        "value": 3.463855421686747
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.355421686746988
+        "value": 3.1626506024096384
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.3533834586466165
+        "value": 3.6090225563909777
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.2030075187969926
+        "value": 3.308270676691729
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.1519756838905775
+        "value": 0.303951367781155
       }
     ]
   },
@@ -1910,47 +1910,47 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.29411764705882354
+        "value": 1.4705882352941175
       },
       {
         "source_a": "GHT",
+        "source_b": "TR",
+        "value": 1.7647058823529411
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SR",
+        "value": 2.0588235294117645
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SBL",
+        "value": 2.3529411764705883
+      },
+      {
+        "source_a": "RP",
         "source_b": "TR",
         "value": 0.8823529411764706
       },
       {
-        "source_a": "GHT",
-        "source_b": "SR",
-        "value": 1.4705882352941175
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SBL",
-        "value": 1.7647058823529411
-      },
-      {
-        "source_a": "RP",
-        "source_b": "TR",
-        "value": 0.29411764705882354
-      },
-      {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.4705882352941175
+        "value": 3.2352941176470593
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.7647058823529411
+        "value": 3.5294117647058822
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.4749262536873156
+        "value": 3.8348082595870205
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.7699115044247788
+        "value": 4.129793510324483
       },
       {
         "source_a": "SR",
@@ -1966,47 +1966,47 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.5882352941176471
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "TR",
-        "value": 1.1764705882352942
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SR",
-        "value": 1.4705882352941175
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SBL",
-        "value": 1.7647058823529411
-      },
-      {
-        "source_a": "RP",
-        "source_b": "TR",
-        "value": 0.29411764705882354
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SR",
-        "value": 1.7647058823529411
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SBL",
         "value": 2.0588235294117645
       },
       {
+        "source_a": "GHT",
+        "source_b": "TR",
+        "value": 2.3529411764705883
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SR",
+        "value": 2.3529411764705883
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SBL",
+        "value": 2.6470588235294117
+      },
+      {
+        "source_a": "RP",
+        "source_b": "TR",
+        "value": 0.8823529411764706
+      },
+      {
+        "source_a": "RP",
+        "source_b": "SR",
+        "value": 4.117647058823529
+      },
+      {
+        "source_a": "RP",
+        "source_b": "SBL",
+        "value": 4.411764705882353
+      },
+      {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.7699115044247788
+        "value": 4.71976401179941
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.0648967551622417
+        "value": 5.014749262536873
       },
       {
         "source_a": "SR",
@@ -2022,52 +2022,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.6606606606606606
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "TR",
-        "value": 0.42042042042042044
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SR",
         "value": 1.1411411411411412
       },
       {
         "source_a": "GHT",
+        "source_b": "TR",
+        "value": 1.0410410410410411
+      },
+      {
+        "source_a": "GHT",
+        "source_b": "SR",
+        "value": 2.2622622622622623
+      },
+      {
+        "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2412412412412412
+        "value": 2.3423423423423424
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.481251253258472
+        "value": 0.8221375576498897
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.0226589131742532
+        "value": 2.6067776218167236
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.142971726488871
+        "value": 2.7471425706837778
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.2207324394636783
+        "value": 3.201921152691615
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.320792475485291
+        "value": 3.301981188713228
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.40420371867421184
+        "value": 0.4850444624090542
       }
     ]
   },
@@ -2078,52 +2078,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.6606606606606606
+        "value": 1.2612612612612613
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.42042042042042044
-      },
-      {
-        "source_a": "GHT",
-        "source_b": "SR",
         "value": 1.1411411411411412
       },
       {
         "source_a": "GHT",
+        "source_b": "SR",
+        "value": 2.6426426426426426
+      },
+      {
+        "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2412412412412412
+        "value": 2.7627627627627627
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.5013033888109084
+        "value": 0.8622418287547624
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.0226589131742532
+        "value": 3.0880288750751954
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.142971726488871
+        "value": 3.248445959494686
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.2207324394636783
+        "value": 3.662197318391035
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.320792475485291
+        "value": 3.7822693616169705
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.40420371867421184
+        "value": 0.5052546483427648
       }
     ]
   },
@@ -2134,52 +2134,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.2478729438457177
+        "value": 2.1554169030062393
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.191151446398185
+        "value": 2.4390243902439024
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.5314804310833807
+        "value": 3.6301758366420875
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.3613159387407827
+        "value": 3.3465683494044245
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.5681818181818182
+        "value": 1.6477272727272725
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.8181818181818181
+        "value": 5.3977272727272725
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.875
+        "value": 5.170454545454546
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.9830028328611897
+        "value": 4.929178470254957
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.039660056657224
+        "value": 4.7025495750708215
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.11514104778353484
+        "value": 0.3454231433506045
       }
     ]
   },
@@ -2190,52 +2190,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.2478729438457177
+        "value": 2.212138400453772
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.191151446398185
+        "value": 2.6091888825865004
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.5314804310833807
+        "value": 4.027226318774816
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.3613159387407827
+        "value": 3.8570618264322176
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.5681818181818182
+        "value": 1.7613636363636362
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.8181818181818181
+        "value": 5.8522727272727275
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.875
+        "value": 5.738636363636364
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.9830028328611897
+        "value": 5.4390934844192635
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.039660056657224
+        "value": 5.325779036827195
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.11514104778353484
+        "value": 0.4605641911341394
       }
     ]
   },
@@ -2246,52 +2246,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.282051282051282
+        "value": 3.205128205128205
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.2237762237762237
+        "value": 3.613053613053613
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.4475524475524475
+        "value": 3.4382284382284385
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 2.3892773892773893
+        "value": 3.5547785547785544
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.6980802792321117
+        "value": 1.6288539848749273
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.3851076207097153
+        "value": 5.119255381035486
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.501454333915067
+        "value": 5.177428737638161
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.608695652173913
+        "value": 6.144927536231884
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.550724637681159
+        "value": 6.202898550724638
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.29832935560859186
+        "value": 0.6563245823389021
       }
     ]
   },
@@ -2302,52 +2302,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.282051282051282
+        "value": 3.4382284382284385
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.2237762237762237
+        "value": 3.8461538461538463
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 2.4475524475524475
+        "value": 3.613053613053613
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 2.3892773892773893
+        "value": 3.7296037296037294
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.6980802792321117
+        "value": 1.8615474112856312
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 2.3851076207097153
+        "value": 5.526468877254217
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 2.501454333915067
+        "value": 5.5846422338568935
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.608695652173913
+        "value": 6.318840579710145
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.550724637681159
+        "value": 6.3768115942028984
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.29832935560859186
+        "value": 0.6563245823389021
       }
     ]
   },
@@ -2358,52 +2358,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7233273056057866
+        "value": 1.9891500904159132
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.81374321880651
+        "value": 2.1699819168173597
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.9041591320072333
+        "value": 2.2603978300180834
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2658227848101267
+        "value": 2.802893309222423
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.45330915684496825
+        "value": 0.9066183136899365
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.2692656391659112
+        "value": 3.535811423390753
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.6319129646418857
+        "value": 4.0797824116047146
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.4466546112115732
+        "value": 4.06871609403255
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.8083182640144666
+        "value": 4.61121157323689
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.9115770282588878
+        "value": 1.1850501367365542
       }
     ]
   },
@@ -2414,52 +2414,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.7233273056057866
+        "value": 2.1699819168173597
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.81374321880651
+        "value": 2.6220614828209765
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.9041591320072333
+        "value": 2.6220614828209765
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.2658227848101267
+        "value": 3.074141048824593
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.45330915684496825
-      },
-      {
-        "source_a": "RP",
-        "source_b": "SR",
         "value": 1.2692656391659112
       },
       {
         "source_a": "RP",
+        "source_b": "SR",
+        "value": 4.0797824116047146
+      },
+      {
+        "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.6319129646418857
+        "value": 4.533091568449683
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.4466546112115732
+        "value": 4.882459312839059
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.8083182640144666
+        "value": 5.334538878842676
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.9115770282588878
+        "value": 1.1850501367365542
       }
     ]
   },
@@ -2470,52 +2470,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.787037037037037
+        "value": 2.175925925925926
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.037037037037037
+        "value": 2.685185185185185
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.3425925925925926
+        "value": 2.175925925925926
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.4351851851851851
+        "value": 2.175925925925926
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 2.0455602045560206
+        "value": 2.278010227801023
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.487680148768015
+        "value": 3.2078103207810322
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.5341701534170153
+        "value": 3.2078103207810322
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.9721079103795156
+        "value": 4.572473708276177
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 3.017832647462277
+        "value": 4.572473708276177
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.2339728591483388
+        "value": 0.4679457182966776
       }
     ]
   },
@@ -2526,52 +2526,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.787037037037037
+        "value": 2.2685185185185186
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.083333333333333
+        "value": 2.8703703703703702
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.3425925925925926
+        "value": 2.4537037037037037
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.4351851851851851
+        "value": 2.5462962962962963
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 2.0455602045560206
+        "value": 2.3709902370990235
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.487680148768015
+        "value": 3.486750348675035
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.5341701534170153
+        "value": 3.5797303579730357
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.9721079103795156
+        "value": 4.846822130772748
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 3.017832647462277
+        "value": 4.938271604938271
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.2339728591483388
+        "value": 0.6083294337856809
       }
     ]
   },
@@ -2582,22 +2582,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.6260162601626018
+        "value": 3.2520325203252036
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.2195121951219512
+        "value": 2.8455284552845526
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.8130081300813009
+        "value": 2.0325203252032518
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.8130081300813009
+        "value": 2.4390243902439024
       },
       {
         "source_a": "RP",
@@ -2607,27 +2607,27 @@
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.6064257028112447
+        "value": 4.417670682730924
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.6064257028112447
+        "value": 4.016064257028113
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.0080321285140563
+        "value": 4.819277108433735
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.0080321285140563
+        "value": 4.417670682730924
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.0
+        "value": 0.40816326530612246
       }
     ]
   },
@@ -2638,22 +2638,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.6260162601626018
+        "value": 3.2520325203252036
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.2195121951219512
+        "value": 2.8455284552845526
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.8130081300813009
+        "value": 3.6585365853658534
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.8130081300813009
+        "value": 4.0650406504065035
       },
       {
         "source_a": "RP",
@@ -2663,27 +2663,27 @@
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.6064257028112447
+        "value": 6.024096385542169
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.6064257028112447
+        "value": 5.622489959839357
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.0080321285140563
+        "value": 6.425702811244979
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.0080321285140563
+        "value": 6.024096385542169
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.0
+        "value": 0.40816326530612246
       }
     ]
   },
@@ -2694,22 +2694,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.0
+        "value": 2.293577981651376
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.9174311926605505
+        "value": 3.211009174311927
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.9174311926605505
+        "value": 2.293577981651376
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.9174311926605505
+        "value": 2.293577981651376
       },
       {
         "source_a": "RP",
@@ -2719,22 +2719,22 @@
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 0.9216589861751152
+        "value": 4.6082949308755765
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 0.9216589861751152
+        "value": 4.6082949308755765
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.36986301369863
+        "value": 5.47945205479452
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.82648401826484
+        "value": 5.47945205479452
       },
       {
         "source_a": "SR",
@@ -2750,22 +2750,22 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 0.0
+        "value": 2.293577981651376
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 0.9174311926605505
+        "value": 3.211009174311927
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 0.9174311926605505
+        "value": 2.7522935779816518
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.9174311926605505
+        "value": 2.7522935779816518
       },
       {
         "source_a": "RP",
@@ -2775,22 +2775,22 @@
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 0.9216589861751152
+        "value": 5.0691244239631335
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 0.9216589861751152
+        "value": 5.0691244239631335
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 1.36986301369863
+        "value": 5.93607305936073
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 1.82648401826484
+        "value": 5.93607305936073
       },
       {
         "source_a": "SR",
@@ -2806,47 +2806,47 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 3.036876355748373
+        "value": 6.507592190889371
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.386117136659436
+        "value": 7.158351409978309
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.3015184381778742
+        "value": 1.735357917570499
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.3015184381778742
+        "value": 1.735357917570499
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.8888888888888888
+        "value": 1.5555555555555556
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 3.111111111111111
+        "value": 6.666666666666667
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 3.111111111111111
+        "value": 7.777777777777778
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.2026431718061676
+        "value": 7.709251101321586
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.4229074889867843
+        "value": 7.709251101321586
       },
       {
         "source_a": "SR",
@@ -2862,47 +2862,47 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 3.470715835140998
+        "value": 7.592190889370933
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.8199566160520604
+        "value": 8.459869848156181
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.3015184381778742
+        "value": 1.735357917570499
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 1.3015184381778742
+        "value": 1.735357917570499
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 0.8888888888888888
+        "value": 1.7777777777777777
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 3.5555555555555554
+        "value": 7.777777777777778
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 3.5555555555555554
+        "value": 8.88888888888889
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.643171806167401
+        "value": 9.030837004405285
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.8634361233480177
+        "value": 9.030837004405285
       },
       {
         "source_a": "SR",
@@ -2918,52 +2918,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.1669203450025367
+        "value": 3.0136986301369864
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.1106037544393708
+        "value": 3.0035514967021815
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.0553018772196854
+        "value": 1.2785388127853883
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.9335362760020295
+        "value": 1.2075088787417554
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 2.303728402546226
+        "value": 3.2737193088814793
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.5762352227947862
+        "value": 2.6977872082449226
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.5459230069718097
+        "value": 2.647266848539962
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.4495532577050496
+        "value": 3.031824114044775
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.36924003614095
+        "value": 2.9916675032627245
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.5195069776917592
+        "value": 0.5806254456554956
       }
     ]
   },
@@ -2974,52 +2974,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.21765601217656
+        "value": 3.592085235920852
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 2.191780821917808
+        "value": 3.3384069000507353
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 1.075596144089295
+        "value": 1.3191273465246067
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 0.9538305428716387
+        "value": 1.248097412480974
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 2.41487319389714
+        "value": 3.748610690108114
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 1.6166515105587551
+        "value": 3.0716378700616347
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 1.566131150853794
+        "value": 3.031221582297666
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 2.5901013954422245
+        "value": 3.3329986949101498
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 2.5097881738781247
+        "value": 3.3229595422146376
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 0.5195069776917592
+        "value": 0.5806254456554956
       }
     ]
   },
@@ -3030,52 +3030,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.5903948147989522
+        "value": 1.914510878876135
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.5632695890528299
+        "value": 1.8352749700188453
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 3.8082389304095194
+        "value": 4.071012506424533
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 3.5733915811865145
+        "value": 3.971075324082005
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 1.0488836880748347
+        "value": 1.1930160043953222
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 4.757793491212923
+        "value": 5.27010538783723
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 4.436706647924709
+        "value": 5.085302071366902
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 4.952135755230929
+        "value": 5.485541157560844
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 4.725971864643045
+        "value": 5.38739456353214
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 1.0920130167951603
+        "value": 0.997371888672913
       }
     ]
   },
@@ -3086,52 +3086,52 @@
       {
         "source_a": "GHT",
         "source_b": "RP",
-        "value": 1.8502259245775958
+        "value": 2.259294157957855
       },
       {
         "source_a": "GHT",
         "source_b": "TR",
-        "value": 1.8466568159267904
+        "value": 2.2014733596025358
       },
       {
         "source_a": "GHT",
         "source_b": "SR",
-        "value": 4.38143777972889
+        "value": 4.712751984466906
       },
       {
         "source_a": "GHT",
         "source_b": "SBL",
-        "value": 4.142307500124918
+        "value": 4.609959454057449
       },
       {
         "source_a": "RP",
         "source_b": "TR",
-        "value": 1.1295121620560975
+        "value": 1.3136019522080074
       },
       {
         "source_a": "RP",
         "source_b": "SR",
-        "value": 5.56051059943346
+        "value": 6.199830180736217
       },
       {
         "source_a": "RP",
         "source_b": "SBL",
-        "value": 5.236569650871573
+        "value": 6.028583864315835
       },
       {
         "source_a": "TR",
         "source_b": "SR",
-        "value": 5.77926973244385
+        "value": 6.427890701677026
       },
       {
         "source_a": "TR",
         "source_b": "SBL",
-        "value": 5.549549805840433
+        "value": 6.341834630101134
       },
       {
         "source_a": "SR",
         "source_b": "SBL",
-        "value": 1.1720939713601386
+        "value": 1.0876449647279796
       }
     ]
   }
